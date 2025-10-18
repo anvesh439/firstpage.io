@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rocky — Web Portfolio</title>
+  <meta name="description" content="Simple free portfolio site hosted on GitHub Pages." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <!-- Simple styling (single-file) -->
+  <style>
+    :root{
+      --maxw:1100px;
+      --accent:#0b82ff;
+      --bg:#0f1720;
+      --card:#0b1220;
+      --muted: #9aa7bd;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,#071021 0%, #0b1220 100%); color:#e6eef8}
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#7bd7ff);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#041423;flex-shrink:0}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px;margin-bottom:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02)); padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    a.btn{display:inline-block;padding:8px 12px;border-radius:10px;text-decoration:none;background:rgba(255,255,255,0.03);color:inherit;border:1px solid rgba(255,255,255,0.03)}
+    main{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .section{background:transparent;padding:16px;border-radius:10px}
+    h2{margin:0 0 10px 0;font-size:18px}
+    ul{padding-left:16px;margin:0;color:var(--muted)}
+    @media (max-width:880px){
+      main{grid-template-columns:1fr}
+      .avatar{width:72px;height:72px;font-size:22px}
+    }
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    .social{display:flex;gap:8px;flex-wrap:wrap}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.02);font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">R</div>
+      <div>
+        <h1>Rocky</h1>
+        <div class="lead">Frontend developer • Android tinkerer • Building small, fast websites — hosted free on GitHub Pages.</div>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <section id="about" class="card section">
+          <h2>About</h2>
+          <p style="color:var(--muted);margin:8px 0 12px 0">
+            Hi — this is a simple one-page portfolio template you can edit. Replace text, add projects, and push to GitHub to publish.
+          </p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div class="badge">Java</div>
+            <div class="badge">Android</div>
+            <div class="badge">HTML</div>
+            <div class="badge">CSS</div>
+            <div class="badge">JavaScript</div>
+          </div>
+        </section>
+
+        <section id="projects" class="card section" style="margin-top:12px">
+          <h2>Projects</h2>
+          <ul>
+            <li><strong>Project A</strong> — small web app: description and link.</li>
+            <li><strong>Project B</strong> — Android utility: description and link.</li>
+            <li><strong>Project C</strong> — demo site hosted on GitHub Pages.</li>
+          </ul>
+        </section>
+
+        <section id="contact" class="card section" style="margin-top:12px">
+          <h2>Contact</h2>
+          <p style="color:var(--muted);margin:8px 0">Email: <a href="mailto:hello@example.com" style="color:var(--accent)">hello@example.com</a></p>
+          <p style="color:var(--muted);margin:8px 0">Replace this email with yours or links to social profiles.</p>
+        </section>
+      </div>
+
+      <aside class="card section">
+        <h2>Quick Links</h2>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages Docs</a>
+          <a class="btn" href="https://freenom.com/" target="_blank" rel="noopener">Freenom (free domains)</a>
+        </div>
+
+        <div style="margin-top:16px">
+          <h2>Notes</h2>
+          <p style="color:var(--muted);margin:8px 0">To publish: push this file as <code>index.html</code> to the repository <code>yourusername.github.io</code>.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Built with ♥ — hosted free on GitHub Pages • Last updated: <!--auto--> <span id="date"></span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
